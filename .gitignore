@@ -1,0 +1,32 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and IDE
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Backups and temporary tests
+backup_*/
+pytest_tmp_*/
+
+# Large datasets (download separately)
+Phishing-URL-Detection/data/raw/*.csv
+Phishing-URL-Detection/data/partitions/
+
+# Trained models
+Phishing-URL-Detection/models/*.joblib

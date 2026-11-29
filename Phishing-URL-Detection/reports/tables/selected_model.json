@@ -1,0 +1,4 @@
+{
+  "selected_model": "Random Forest",
+  "rule": "F1 và recall đều chênh <= 0.001 giữa ['KNN', 'Random Forest']; chọn theo thời gian dự đoán nhỏ nhất."
+}
